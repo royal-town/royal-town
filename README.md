@@ -221,3 +221,33 @@ $$\small \color{#eca843}{\text{°˖𓍢ִ໋ CHARACTERS}}$$
 </p>
 
 $\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[zephhatred](https://github.com/zephhatred)<u> $\small \color{#bdb9aa}{\text{is Royaltown's Shedletsky!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
+
+<p align=center>
+$$\LARGE \color{#392525}{\text{ ᡣ𐭩 •｡ꪆৎ ˚⋅}}$$
+</p>
+
+<p align=center>
+$$\large \color{#dacd9a}{\text{✧˖°. TADC}}$$
+</p>
+
+<picture>
+<img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/35f7ae9b-7e81-407b-ba25-e669cd2424f6" />
+</picture>
+
+<p align=left>
+$$\small \color{#eca843}{\text{°˖𓍢ִ໋ CHARACTERS}}$$
+</p>
+
+$\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[rodoifo](https://github.com/rodoifo) $\small \color{#bdb9aa}{\text{is Royaltown's Jax!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
+
+$\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[nshoe-X3](https://github.com/nshoe-X3) $\small \color{#bdb9aa}{\text{is Royaltown's Pomni!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
+
+<picture>
+<img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/c050c3c9-453b-40e7-89b8-c002e22255cd" />
+</picture>
+
+<p align=left>
+$$\small \color{#e20431}{\text{ৎ𝄢 SHIPS (pairs)}}$$
+</p>
+
+$\small \color{#e20431}{\text{₊⊹⁀➴}}$ <u>[rodoifo](https://github.com/rodoifo) + <u>[nshoe-X3](https://github.com/nshoe-X3) $\small \color{#bdb9aa}{\text{is Royaltown's funnybunny! (Jax X Pomni)}}$ $\small \color{#e20431}{\text{ৎ𝄢}}$
