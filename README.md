@@ -33,7 +33,7 @@ $$\LARGE \color{#392525}{\text{𓆩 . ༺ ✧ ༻ . 𓆪}}$$
 </picture>
 
 <p align=left>
-$$\large \color{#cab39e}{\text{ཐིཋྀ: I am thy power, dom Spriggius 'Jewels' Sagittarius the first of this name!}}$$
+$$\large \color{#cab39e}{\text{ཐིཋྀ: I am thy power, dom Spriggius 'Jewels' Sagittarius the first}}$$
 </p>
 
 <p align=left>
