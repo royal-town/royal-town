@@ -117,7 +117,7 @@ $$\LARGE \color{#392525}{\text{𓆩 . ༺ ✧ ༻ . 𓆪}}$$
 <p> $$\large \color{#a5957b}{\text{Can you nominate in problematic fandoms?}}$$ </p>
 
 <p> $$\small \color{#362e2b}{\text{★: We don't mind the fandom you want to nominate in. We only care if YOU are the one that's problematic (however if you are problematic then bye bye)}}$$ </p>
-<p> $$\small \color{#362e2b}{\text{★: What we do mind is what you NOMINATE as. Specifically in the ship section. Darkships will not be accepted, and you will have your other nominations removed.}}$$ </p>
+<p> $$\small \color{#362e2b}{\text{★: What we do mind is what you NOMINATE as. Specifically in the ship section. Darkships/problematic ships will not be accepted.}}$$ </p>
 <p> $$\small \color{#362e2b}{\text{★: We also do mind if the character you want to nominate as is based off a real life person someone like h.tl.r or st.lin, etc, if there is any.}}$$ </p>
 
 <p> $$\large \color{#a5957b}{\text{How long do you take to update?}}$$ </p>
