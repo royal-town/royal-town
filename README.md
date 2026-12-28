@@ -3,5 +3,5 @@
 </picture>
 
 <p align=center>
-$$\HUGE \color{#c8b890}{\text{Welcome welcome!}}$
+$$\HUGE \color{#c8b890}{\text{Welcome welcome!}}$$
 </p>
