@@ -177,7 +177,7 @@ $$\LARGE \color{#392525}{\text{ ᡣ𐭩 •｡ꪆৎ ˚⋅}}$$
 </p>
 
 <p align=center>
-$$\large \color{#dacd9a}{\text{✧˖°. COUNTRYHUMANS/COUNTRYBALLS}}$$
+$$\large \color{#dacd9a}{\text{✧˖°. COUNTRYHUMANS/BALLS}}$$
 </p>
 
 <picture>
