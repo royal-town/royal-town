@@ -5,3 +5,19 @@
 <p align=center>
 $$\HUGE \color{#c8b890}{\text{Welcome welcome!}}$$
 </p>
+
+<p align=center>
+$$\HUGE \color{#c6b695}{\text{Enjoy thy keep at mine radiant palace}}$$
+</p>
+
+<p align=center>
+$$\LARGE \color{#53423a}{\text{𓆩 . ༺ ✧ ༻ . 𓆪}}$$
+</p>
+
+<picture>
+<img align="right" width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/d5166a5f-cfce-42c0-9fe9-d3d33e2b0253" />
+</picture>
+
+<p align=left>
+$$\large \color{#c8b890}{\text{I am thy power, dom spriggius 'jewels' sagittarius the first of this name!}}$
+</p>
