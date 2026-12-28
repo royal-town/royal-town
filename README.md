@@ -192,7 +192,7 @@ $$\small \color{#eca843}{\text{°˖𓍢ִ໋ CHARACTERS}}$$
 
 $\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[SouHeroiDoMar](https://github.com/SouHeroiDoMar)<u> $\small \color{#bdb9aa}{\text{is Royaltown's Portugal!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
 
-$\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[ONLYBEARSANDVODKAINMYHEART]([https://github.com/SouHeroiDoMar](https://github.com/ONLYBEARSANDVODKAINMYHEART))<u> $\small \color{#bdb9aa}{\text{is Royaltown's Russia!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
+$\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[ONLYBEARSANDVODKAINMYHEART](https://github.com/ONLYBEARSANDVODKAINMYHEART)<u> $\small \color{#bdb9aa}{\text{is Royaltown's Russia!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
 
 <picture>
 <img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/22086af0-3a34-4f42-a092-7538358c7da7" />
