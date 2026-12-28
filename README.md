@@ -238,7 +238,7 @@ $$\large \color{#dacd9a}{\text{✧˖°. TADC}}$$
 $$\small \color{#eca843}{\text{°˖𓍢ִ໋ CHARACTERS}}$$
 </p>
 
-$\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[rodoifo](https://github.com/rodoifo) $\small \color{#bdb9aa}{\text{is Royaltown's Jax!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
+$\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[rodoIfo](https://github.com/rodoifo) $\small \color{#bdb9aa}{\text{is Royaltown's Jax!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
 
 $\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[nshoe-X3](https://github.com/nshoe-X3) $\small \color{#bdb9aa}{\text{is Royaltown's Pomni!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
 
@@ -250,4 +250,4 @@ $\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[nshoe-X3](https://github.com/n
 $$\small \color{#e20431}{\text{ৎ𝄢 SHIPS (pairs)}}$$
 </p>
 
-$\small \color{#e20431}{\text{₊⊹⁀➴}}$ <u>[rodoifo](https://github.com/rodoifo) + <u>[nshoe-X3](https://github.com/nshoe-X3) $\small \color{#bdb9aa}{\text{is Royaltown's funnybunny! (Jax X Pomni)}}$ $\small \color{#e20431}{\text{ৎ𝄢}}$
+$\small \color{#e20431}{\text{₊⊹⁀➴}}$ <u>[rodoIfo](https://github.com/rodoifo) + <u>[nshoe-X3](https://github.com/nshoe-X3) $\small \color{#bdb9aa}{\text{is Royaltown's funnybunny! (Jax X Pomni)}}$ $\small \color{#e20431}{\text{ৎ𝄢}}$
