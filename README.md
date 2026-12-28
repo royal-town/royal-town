@@ -45,33 +45,169 @@ $$\large \color{#cab39e}{\text{ཐིཋྀ: Whom told thou to speak?}}$$
 </p>
 
 <p align=left>
-$$\large \color{#362e2b}{\text{★: ...}}$$
+$$\large \color{#362e2b}{\text{★: ...????}}$$
 </p>
 
 <picture>
 <img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/35f7ae9b-7e81-407b-ba25-e669cd2424f6" />
 </picture>
 <p align=left>
-$$\small \color{#eca843}{\text{₊⊹⁀➴[USER] is Royaltown's [CHARACTER] from [FANDOM]}}$$
+$$\small \color{#eca843}{\text{₊⊹⁀➴[USER] is Royaltown's [CHARACTER] from [FANDOM] °˖𓍢ִ໋ }}$$
 </p>
 
 <picture>
 <img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/85665355-56d1-4ff9-b127-20d2cfcbb215" />
 </picture>
 <p align=left>
-$$\small \color{#09824f}{\text{₊⊹⁀➴[USER] is Royaltown's [CHARACTER]'s biggest fan from [FANDOM]}}$$
+$$\small \color{#09824f}{\text{₊⊹⁀➴[USER] is Royaltown's [CHARACTER]'s biggest fan from [FANDOM] °˖𓍢ִ໋ }}$$
 </p>
 
 <picture>
 <img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/22086af0-3a34-4f42-a092-7538358c7da7" />
 </picture>
 <p align=left>
-$$\small \color{#886697}{\text{₊⊹⁀➴[USER] is Royaltown's [SHIP NAME]'s biggest shipper from [FANDOM]}}$$
+$$\small \color{#886697}{\text{₊⊹⁀➴[USER] is Royaltown's [SHIP NAME]'s biggest shipper from [FANDOM] ৎ𝄢}}$$
 </p>
 
 <picture>
 <img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/c050c3c9-453b-40e7-89b8-c002e22255cd" />
 </picture>
-<div align=left>
-$$\small \color{#e20431}{\text{₊⊹⁀➴[2 USERS] is Royaltown's [SHIP NAME] from [FANDOM]}}$$
-</div>
+<p align=left>
+$$\small \color{#e20431}{\text{₊⊹⁀➴[USER + USER] is Royaltown's [SHIP NAME] from [FANDOM] ৎ𝄢}}$$
+</p>
+
+<p align=left>
+$$\large \color{#cab39e}{\text{ཐིཋྀ: ...I forgive thou}}$$
+</p>
+
+<p align=left>
+$$\large \color{#cab39e}{\text{ཐིཋྀ: Haply, thou could speak about the information of our nomination event, Strange?}}$$
+</p>
+
+<p align=left>
+$$\large \color{#362e2b}{\text{★: ...Fine, SO}}$$
+</p>
+
+<p align=center>
+$$\LARGE \color{#392525}{\text{𓆩 . ༺ ✧ ༻ . 𓆪}}$$
+</p>
+
+<details> 
+<summary> $$\LARGE \color{#887658}{\text{Moe information hither}}$$ </summary>
+
+<p> $$\large \color{#93816a}{\text{We do a small investigation on your account and fandom before accepting...Ok?}}$$ </p>
+
+<p> $$\large \color{#93816a}{\text{We separate fandom by fandom alphabetically and category by category by the order given.}}$$ </p>
+
+<p> $$\large \color{#a5957b}{\text{How many times can we nominate?}}$$ </p>
+
+<p> $$\small \color{#362e2b}{\text{★: You can nominate twice. Let's say, if you'd like to nominate twice instead of once, you have the freedom to pick whatever.}}$$ </p>
+<p> $$\small \color{#362e2b}{\text{★: You can nominate to be Royaltown's [character] in the same fandom, or nominate in two different fandoms.}}$$ </p>
+<p> $$\small \color{#362e2b}{\text{★: Of course, you can also nominate in different categories of the same fandom or two different fandoms.}}$$ </p>
+
+<p> $$\large \color{#a5957b}{\text{Where can we add suggestions or report someone problematic?}}$$ </p>
+
+<p> $$\small \color{#362e2b}{\text{★: Strictly on discord (user: therealsatomi) to report people.}}$$ </p>
+<p> $$\small \color{#362e2b}{\text{★: Suggest on our atabook. Or if you find "Spriggs" around on safe server 1, whisper to them a suggestion}}$$ </p>
+
+<p> $$\large \color{#a5957b}{\text{Can you nominate in problematic fandoms?}}$$ </p>
+
+<p> $$\small \color{#362e2b}{\text{★: We don't mind the fandom you want to nominate in. We only care if YOU are the one that's problematic (however if you are problematic then bye bye)}}$$ </p>
+<p> $$\small \color{#362e2b}{\text{★: What we do mind is what you NOMINATE as. Specifically in the ship section. Darkships will not be accepted, and you will have your other nominations removed.}}$$ </p>
+<p> $$\small \color{#362e2b}{\text{★: We also do mind if the character you want to nominate as is based off a real life person someone like h.tl.r or st.lin, etc, if there is any.}}$$ </p>
+
+<p> $$\large \color{#a5957b}{\text{How long do you take to update?}}$$ </p>
+
+<p> $$\small \color{#362e2b}{\text{★: Since its winter break, we can update nominations very quickly. But usually its on the weekends. If we update suggestions, we take one day.}}$$
+
+<p> $$\large \color{#a5957b}{\text{Can poly's nominate in the pair nomination?}}$$ </p>
+
+<p> $$\small \color{#362e2b}{\text{★: Yes! Of course. Just send the github accounts.}}$$
+
+<p> $$\large \color{#a5957b}{\text{Where is my nomination?}}$$ </p>
+
+<p> $$\small \color{#362e2b}{\text{★: If we haven't added you yet, either "Spriggs" jumped over you or we didn't find your user. Let us know on our atabook!}}$$
+<p> $$\small \color{#362e2b}{\text{★: If you were already added, we have removed you after we were informed that you could be problematic. If this is false, strictly talk to us on discord.}}$$
+</details>
+
+<p align=center>
+$$\LARGE \color{#392525}{\text{𓆩 . ༺ ✧ ༻ . 𓆪}}$$
+</p>
+
+<p align=left>
+$$\large \color{#362e2b}{\text{★: Nominate, suggest and report here.}}$$
+</p>
+
+<u>[strawpage](https://royaltownnominate.straw.page/)<u> $\color{#856e4c}{\text{TO NOMINATE}}$
+
+<u>[atabook](https://royaltown.atabook.org/)<u> $\color{#856e4c}{\text{TO SUGGEST}}$
+
+$\color{#856e4c}{\text{discord: therealsatomi TO REPORT (add the user)}}$
+
+<p align=center>
+$$\LARGE \color{#392525}{\text{𓆩 . ༺ ✧ ༻ . 𓆪}}$$
+</p>
+
+<p align=center>
+$$\LARGE \color{#887658}{\text{⊹₊⟡⋆ NOMINATIONS}}$$
+</p>
+
+<p align=center>
+$$\large \color{#dacd9a}{\text{✧˖°. BAD THINGS}}$$
+</p>
+
+<picture>
+<img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/35f7ae9b-7e81-407b-ba25-e669cd2424f6" />
+</picture>
+
+<p align=left>
+$$\small \color{#eca843}{\text{°˖𓍢ִ໋ CHARACTERS}}$$
+</p>
+
+$\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[zephhatred](https://github.com/zephhatred)<u> $\small \color{#bdb9aa}{\text{is Royaltown's Ivan!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
+
+<p align=center>
+$$\LARGE \color{#392525}{\text{ ᡣ𐭩 •｡ꪆৎ ˚⋅}}$$
+</p>
+
+<p align=center>
+$$\large \color{#dacd9a}{\text{✧˖°. COUNTRYHUMANS/COUNTRYBALLS}}$$
+</p>
+
+<picture>
+<img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/35f7ae9b-7e81-407b-ba25-e669cd2424f6" />
+</picture>
+
+<p align=left>
+$$\small \color{#eca843}{\text{°˖𓍢ִ໋ CHARACTERS}}$$
+</p>
+
+$\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[SouHeroiDoMar](https://github.com/SouHeroiDoMar)<u> $\small \color{#bdb9aa}{\text{is Royaltown's Portugal!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
+
+<picture>
+<img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/22086af0-3a34-4f42-a092-7538358c7da7" />
+</picture>
+
+<p align=left>
+$$\small \color{#886697}{\text{ৎ𝄢 SHIPS (fan)}}$$
+</p>
+
+$\small \color{#886697}{\text{₊⊹⁀➴}}$ <u>[SouHeroiDoMar](https://github.com/SouHeroiDoMar)<u> $\small \color{#bdb9aa}{\text{is Royaltown's biggest PortUK fan!}}$ $\small \color{#886697}{\text{ৎ𝄢}}$
+
+<p align=center>
+$$\LARGE \color{#392525}{\text{ ᡣ𐭩 •｡ꪆৎ ˚⋅}}$$
+</p>
+
+<p align=center>
+$$\large \color{#dacd9a}{\text{✧˖°. ROBLOX}}$$
+</p>
+
+<picture>
+<img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/35f7ae9b-7e81-407b-ba25-e669cd2424f6" />
+</picture>
+
+<p align=left>
+$$\small \color{#eca843}{\text{°˖𓍢ִ໋ CHARACTERS}}$$
+</p>
+
+$\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[zephhatred](https://github.com/zephhatred)<u> $\small \color{#bdb9aa}{\text{is Royaltown's Shedletsky!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
