@@ -128,6 +128,10 @@ $$\LARGE \color{#392525}{\text{𓆩 . ༺ ✧ ༻ . 𓆪}}$$
 
 <p> $$\small \color{#362e2b}{\text{★: If we haven't added you yet, either "Spriggs" jumped over you or we didn't find your user. Let us know on our atabook!}}$$
 <p> $$\small \color{#362e2b}{\text{★: If you were already added, we have removed you after we were informed that you could be problematic. If this is false, strictly talk to us on discord.}}$$
+
+<p> $$\large \color{#a5957b}{\text{How do I know if my nomination was accepted?}}$$ </p>
+
+<p> $$\small \color{#362e2b}{\text{★: We will follow your github account, if able. If not possible, just stalk our page or something lol}}$$
 </details>
 
 <p align=center>
