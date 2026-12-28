@@ -19,5 +19,5 @@ $$\LARGE \color{#53423a}{\text{𓆩 . ༺ ✧ ༻ . 𓆪}}$$
 </picture>
 
 <p align=left>
-$$\large \color{#c8b890}{\text{I am thy power, dom spriggius 'jewels' sagittarius the first of this name!}}$
+$$\large \color{#c8b890}{\text{I am thy power, dom spriggius 'jewels' sagittarius the first of this name!}}$$
 </p>
