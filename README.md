@@ -1,6 +1,6 @@
-$\tiny \color{#ffffff}{\text{very wonky on mobile bro im so angry}}$
+$\tiny \color{#ffffff}{\text{very wonky on mobile bro im so angry. THIS IS BETTER IF YOU PUT YOUR MOBILE DEVICE ON HORIZONTAL!!!!!!!!!!!!!!!!!!!}}$
 
-<u>[for mobile](https://royaltownextra.straw.page/)<u>
+<u>[for mobile if needed](https://royaltownextra.straw.page/)<u>
 
 <picture>
 <img align=center width="1200" height="200" alt="image" src="https://github.com/user-attachments/assets/64e7df18-a5b3-4710-8d29-5eb7d5b7bf59" />
