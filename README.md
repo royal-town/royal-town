@@ -32,18 +32,11 @@ $$\LARGE \color{#392525}{\text{𓆩 . ༺ ✧ ༻ . 𓆪}}$$
 <img align="left" width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/d5166a5f-cfce-42c0-9fe9-d3d33e2b0253" />
 </picture>
 
-<p align=right>
 $$\large \color{#cab39e}{\text{ཐིཋྀ: I am thy power, dom Spriggius 'Jewels' Sagittarius the first}}$$
 
 $$\large \color{#cab39e}{\text{ཐིཋྀ: Thy intent, at mine palace, is to nominate as Anyone or aught!}}$$
 
 $$\large \color{#362e2b}{\text{★: We have, currently, four categories you can nominate as:}}$$
-
-$$\large \color{#cab39e}{\text{ཐིཋྀ: Whom told thou to speak?}}$$
-
-$$\large \color{#362e2b}{\text{★: ...????}}$$
-</p>
-
 
 <picture>
 <img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/35f7ae9b-7e81-407b-ba25-e669cd2424f6" />
@@ -72,6 +65,10 @@ $$\small \color{#886697}{\text{₊⊹⁀➴[USER] is Royaltown's [SHIP NAME]'s b
 <p align=left>
 $$\small \color{#e20431}{\text{₊⊹⁀➴[USER + USER] is Royaltown's [SHIP NAME] from [FANDOM] ৎ𝄢}}$$
 </p>
+
+$$\large \color{#cab39e}{\text{ཐིཋྀ: Whom told thou to speak?}}$$
+
+$$\large \color{#362e2b}{\text{★: ...????}}$$
 
 $$\large \color{#cab39e}{\text{ཐིཋྀ: ...I forgive thou}}$$
 
