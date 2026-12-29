@@ -206,6 +206,24 @@ $$\LARGE \color{#392525}{\text{ ᡣ𐭩 •｡ꪆৎ ˚⋅}}$$
 </p>
 
 <p align=center>
+$$\large \color{#dacd9a}{\text{✧˖°. MURDER DRONES}}$$
+</p>
+
+<picture>
+<img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/35f7ae9b-7e81-407b-ba25-e669cd2424f6" />
+</picture>
+
+<p align=left>
+$$\small \color{#eca843}{\text{°˖𓍢ִ໋ CHARACTERS}}$$
+</p>
+
+$\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[9i71](https://github.com/9i71)<u> $\small \color{#bdb9aa}{\text{is Royaltown's Rebecca!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
+
+<p align=center>
+$$\LARGE \color{#392525}{\text{ ᡣ𐭩 •｡ꪆৎ ˚⋅}}$$
+</p>
+
+<p align=center>
 $$\large \color{#dacd9a}{\text{✧˖°. ROBLOX}}$$
 </p>
 
