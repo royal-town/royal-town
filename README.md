@@ -29,7 +29,7 @@ $$\LARGE \color{#392525}{\text{𓆩 . ༺ ✧ ༻ . 𓆪}}$$
 </p>
 
 <picture>
-<img align="right" width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/d5166a5f-cfce-42c0-9fe9-d3d33e2b0253" />
+<img align="left" width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/d5166a5f-cfce-42c0-9fe9-d3d33e2b0253" />
 </picture>
 
 <p align=right>
