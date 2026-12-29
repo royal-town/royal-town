@@ -38,6 +38,10 @@ $$\large \color{#cab39e}{\text{ཐིཋྀ: Thy intent, at mine palace, is to n
 
 $$\large \color{#362e2b}{\text{★: We have, currently, four categories you can nominate as:}}$$
 
+$$\large \color{#cab39e}{\text{ཐིཋྀ: Whom told thou to speak?}}$$
+
+$$\large \color{#362e2b}{\text{★: ...????}}$$
+
 <picture>
 <img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/35f7ae9b-7e81-407b-ba25-e669cd2424f6" />
 </picture>
@@ -65,10 +69,6 @@ $$\small \color{#886697}{\text{₊⊹⁀➴[USER] is Royaltown's [SHIP NAME]'s b
 <p align=left>
 $$\small \color{#e20431}{\text{₊⊹⁀➴[USER + USER] is Royaltown's [SHIP NAME] from [FANDOM] ৎ𝄢}}$$
 </p>
-
-$$\large \color{#cab39e}{\text{ཐིཋྀ: Whom told thou to speak?}}$$
-
-$$\large \color{#362e2b}{\text{★: ...????}}$$
 
 $$\large \color{#cab39e}{\text{ཐིཋྀ: ...I forgive thou}}$$
 
