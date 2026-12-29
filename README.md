@@ -78,7 +78,7 @@ $$\small \color{#886697}{\text{₊⊹⁀➴[USER] is Royaltown's [SHIP NAME]'s b
 <img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/c050c3c9-453b-40e7-89b8-c002e22255cd" />
 </picture>
 <p align=left>
-$$\small \color{#e20431}{\text{₊⊹⁀➴[USER + USER] is Royaltown's [SHIP NAME] from [FANDOM] ৎ𝄢}}$$
+$$\small \color{#e20431}{\text{₊⊹⁀➴[USER + USER] are Royaltown's [SHIP NAME] from [FANDOM] ৎ𝄢}}$$
 </p>
 
 $$\large \color{#cab39e}{\text{ཐིཋྀ: ...I forgive thou}}$$
@@ -265,4 +265,4 @@ $\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[nshoe-X3](https://github.com/n
 $$\small \color{#e20431}{\text{ৎ𝄢 SHIPS (pairs)}}$$
 </p>
 
-$\small \color{#e20431}{\text{₊⊹⁀➴}}$ <u>[rodoIfo](https://github.com/rodoifo) + <u>[nshoe-X3](https://github.com/nshoe-X3) $\small \color{#bdb9aa}{\text{is Royaltown's funnybunny! (Jax X Pomni)}}$ $\small \color{#e20431}{\text{ৎ𝄢}}$
+$\small \color{#e20431}{\text{₊⊹⁀➴}}$ <u>[rodoIfo](https://github.com/rodoifo) + <u>[nshoe-X3](https://github.com/nshoe-X3) $\small \color{#bdb9aa}{\text{are Royaltown's funnybunny! (Jax X Pomni)}}$ $\small \color{#e20431}{\text{ৎ𝄢}}$
