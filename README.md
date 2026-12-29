@@ -1,6 +1,6 @@
 $\small \color{#ffffff}{\text{!!! very wonky on mobile bro im so angry. use the mobile ver to look at it fully pls !!!}}$
 
-$\small \color{#ffffff}{\texta{also like, follow my main account pls}}$ <u>[SouHeroiDoMar](https://github.com/SouHeroiDoMar)<u>
+$\small \color{#ffffff}{\text{also like, follow my main account pls}}$ <u>[SouHeroiDoMar](https://github.com/SouHeroiDoMar)<u>
 
 <u>[for mobile if needed](https://royaltownextra.straw.page/)<u>
 
