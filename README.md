@@ -4,6 +4,8 @@ $\small \color{#ffffff}{\text{also like, follow my main account pls}}$ <u>[SouHe
 
 <u>[for mobile if needed](https://royaltownextra.straw.page/)<u>
 
+$\small \color{#ffffff}{\text{inspired by some other award accounts!!}}$
+
 <picture>
 <img align=center width="1200" height="200" alt="image" src="https://github.com/user-attachments/assets/64e7df18-a5b3-4710-8d29-5eb7d5b7bf59" />
 </picture>
