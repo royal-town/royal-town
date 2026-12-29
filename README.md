@@ -1,4 +1,4 @@
-$\tiny \color{#ffffff}{\text{very wonky on mobile bro im so angry. THIS IS BETTER IF YOU PUT YOUR MOBILE DEVICE ON HORIZONTAL!!!!!!!!!!!!!!!!!!!}}$
+$\small \color{#ffffff}{\text{!!! very wonky on mobile bro im so angry. use the mobile ver to look at it fully pls !!!}}$
 
 <u>[for mobile if needed](https://royaltownextra.straw.page/)<u>
 
