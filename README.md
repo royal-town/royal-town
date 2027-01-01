@@ -143,9 +143,9 @@ $$\LARGE \color{#392525}{\text{𓆩 . ༺ ✧ ༻ . 𓆪}}$$
 $$\large \color{#362e2b}{\text{★: Nominate, suggest and report here.}}$$
 </p>
 
-<u>[strawpage](https://royaltownnominate.straw.page/)<u> $\color{#856e4c}{\text{TO NOMINATE}}$
+<u>[strawpage](https://royaltownnominate.straw.page/)<u> $\color{#856e4c}{\text{TO REPORT}}$
 
-<u>[atabook](https://royaltown.atabook.org/)<u> $\color{#856e4c}{\text{TO SUGGEST}}$
+<u>[atabook](https://royaltown.atabook.org/)<u> $\color{#856e4c}{\text{TO NOMINATE}}$
 
 $\color{#856e4c}{\text{discord: therealsatomi TO REPORT (add the user)}}$
 
@@ -190,6 +190,8 @@ $$\small \color{#eca843}{\text{°˖𓍢ִ໋ CHARACTERS}}$$
 $\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[SouHeroiDoMar](https://github.com/SouHeroiDoMar)<u> $\small \color{#bdb9aa}{\text{is Royaltown's Portugal!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
 
 $\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[ONLYBEARSANDVODKAINMYHEART](https://github.com/ONLYBEARSANDVODKAINMYHEART)<u> $\small \color{#bdb9aa}{\text{is Royaltown's Russia!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
+
+$\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[thebrokehomie](https://github.com/thebrokehomie)<u> $\small \color{#bdb9aa}{\text{is Royaltown's Oceania!}}$ $\small \color{#eca843}{\text{°˖𓍢ִ໋ }}$
 
 <picture>
 <img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/22086af0-3a34-4f42-a092-7538358c7da7" />
