@@ -64,7 +64,7 @@ $$\small \color{#eca843}{\text{₊⊹⁀➴[USER] is Royaltown's [CHARACTER] fro
 <img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/85665355-56d1-4ff9-b127-20d2cfcbb215" />
 </picture>
 <p align=left>
-$$\small \color{#09824f}{\text{₊⊹⁀➴[USER] is Royaltown's [CHARACTER]'s biggest fan from [FANDOM] °˖𓍢ִ໋ }}$$
+$$\small \color{#09824f}{\text{₊⊹⁀➴[USER] is Royaltown's fictkins [CHARACTER] from [FANDOM] °˖𓍢ִ໋ }}$$
 </p>
 
 <picture>
