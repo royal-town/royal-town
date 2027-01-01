@@ -143,7 +143,7 @@ $$\LARGE \color{#392525}{\text{𓆩 . ༺ ✧ ༻ . 𓆪}}$$
 $$\large \color{#362e2b}{\text{★: Nominate, suggest and report here.}}$$
 </p>
 
-<u>[strawpage](https://royaltownnominate.straw.page/)<u> $\color{#856e4c}{\text{TO REPORT}}$
+<u>[strawpage](https://royaltownnominate.straw.page/)<u> $\color{#856e4c}{\text{TO SUGGEST}}$
 
 <u>[atabook](https://royaltown.atabook.org/)<u> $\color{#856e4c}{\text{TO NOMINATE}}$
 
