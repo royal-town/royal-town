@@ -201,7 +201,7 @@ $\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[thebrokehomie](https://github.
 $$\small \color{#886697}{\text{ৎ𝄢 SHIPS (fan)}}$$
 </p>
 
-$\small \color{#886697}{\text{₊⊹⁀➴}}$ <u>[SouHeroiDoMar](https://github.com/SouHeroiDoMar)<u> $\small \color{#bdb9aa}{\text{is Royaltown's PortUK fan!}}$ $\small \color{#886697}{\text{ৎ𝄢}}$
+$\small \color{#886697}{\text{₊⊹⁀➴}}$ <u>[SouHeroiDoMar](https://github.com/SouHeroiDoMar)<u> $\small \color{#bdb9aa}{\text{is Royaltown's PortUK shipper!}}$ $\small \color{#886697}{\text{ৎ𝄢}}$
 
 <p align=center>
 $$\LARGE \color{#392525}{\text{ ᡣ𐭩 •｡ꪆৎ ˚⋅}}$$
