@@ -71,7 +71,7 @@ $$\small \color{#09824f}{\text{₊⊹⁀➴[USER] is Royaltown's fictkins [CHARA
 <img align=left width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/22086af0-3a34-4f42-a092-7538358c7da7" />
 </picture>
 <p align=left>
-$$\small \color{#886697}{\text{₊⊹⁀➴[USER] is Royaltown's [SHIP NAME]'s biggest shipper from [FANDOM] ৎ𝄢}}$$
+$$\small \color{#886697}{\text{₊⊹⁀➴[USER] is Royaltown's [SHIP NAME]'s shipper from [FANDOM] ৎ𝄢}}$$
 </p>
 
 <picture>
@@ -109,7 +109,7 @@ $$\LARGE \color{#392525}{\text{𓆩 . ༺ ✧ ༻ . 𓆪}}$$
 <p> $$\large \color{#a5957b}{\text{Where can we add suggestions or report someone problematic?}}$$ </p>
 
 <p> $$\small \color{#362e2b}{\text{★: Strictly on discord (user: therealsatomi) to report people.}}$$ </p>
-<p> $$\small \color{#362e2b}{\text{★: Suggest on our atabook. Or if you find "Spriggs" around on safe server 1, whisper to them a suggestion}}$$ </p>
+<p> $$\small \color{#362e2b}{\text{★: Suggest on our strawpage. Or if you find "Spriggs" around on safe server 1, whisper to them a suggestion}}$$ </p>
 
 <p> $$\large \color{#a5957b}{\text{Can you nominate in problematic fandoms?}}$$ </p>
 
@@ -201,7 +201,7 @@ $\small \color{#eca843}{\text{₊⊹⁀➴}}$ <u>[thebrokehomie](https://github.
 $$\small \color{#886697}{\text{ৎ𝄢 SHIPS (fan)}}$$
 </p>
 
-$\small \color{#886697}{\text{₊⊹⁀➴}}$ <u>[SouHeroiDoMar](https://github.com/SouHeroiDoMar)<u> $\small \color{#bdb9aa}{\text{is Royaltown's biggest PortUK fan!}}$ $\small \color{#886697}{\text{ৎ𝄢}}$
+$\small \color{#886697}{\text{₊⊹⁀➴}}$ <u>[SouHeroiDoMar](https://github.com/SouHeroiDoMar)<u> $\small \color{#bdb9aa}{\text{is Royaltown's PortUK fan!}}$ $\small \color{#886697}{\text{ৎ𝄢}}$
 
 <p align=center>
 $$\LARGE \color{#392525}{\text{ ᡣ𐭩 •｡ꪆৎ ˚⋅}}$$
